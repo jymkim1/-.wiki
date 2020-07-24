@@ -1,4 +1,7 @@
-# 도메인 관리 > 시나리오 메인화면
+# 도메인 관리 > 시나리오
+
+## 시나리오 메인화면
+
 * 현재 등록되어 있는 시나리오의 목록을 볼 수 있습니다.
 * 시나리오 클릭시 그에 해당하는 task graph 화면으로 전환됩니다.
 * ETRI 대화 시스템 구성요소 : Domain, Task, Entity, Intent
@@ -90,3 +93,9 @@
 * 우측 상단의 Create Intent를 클릭하여 새로운 Intent를 생성 가능합니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88265874-32dd8700-cd09-11ea-9003-6cf0faddbc3f.png)
+
+# 도메인 관리 > BQA
+
+* Q&A List를 볼 수 있습니다.
+
+![image](https://user-images.githubusercontent.com/68629376/88350870-65ca5e00-cd8f-11ea-9da4-81c1a1f65d49.png)
