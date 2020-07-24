@@ -97,5 +97,12 @@
 # 도메인 관리 > BQA
 
 * Q&A List를 볼 수 있습니다.
+* Q&A Index 로 이동 가능합니다.
+* Q&A DOMAIN 으로 이동 가능합니다.
+* 좌측의 Q&A 목록에서 선택을 하면 그에 해당하는 Q&A list 를 확인 할 수 있습니다.
+* 검색창에서 검색어를 입력하여 그에 해당하는 질문/응답 list 를 볼 수 있습니다.
+
 
 ![image](https://user-images.githubusercontent.com/68629376/88350870-65ca5e00-cd8f-11ea-9da4-81c1a1f65d49.png)
+
+
