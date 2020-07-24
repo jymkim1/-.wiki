@@ -1,6 +1,7 @@
-## 도메인 관리 > 시나리오 메인화면
+# 도메인 관리 > 시나리오 메인화면
 * 현재 등록되어 있는 시나리오의 목록을 볼 수 있습니다.
 * 시나리오 클릭시 그에 해당하는 task graph 화면으로 전환됩니다.
+* ETRI 대화 시스템 구성요소 : Domain, Task, Entity, Intent
 
 ![image](https://user-images.githubusercontent.com/68629376/88260109-b3e35100-ccfe-11ea-998f-3a3b3ab00b2a.png)
 
@@ -9,7 +10,18 @@
 
 ![image](https://user-images.githubusercontent.com/68629376/88260580-9fec1f00-ccff-11ea-9bea-d2936e581985.png)
 
-### 시나리오 > Task
+## 시나리오 > Task
+
+### Task
+* 태스크 그래프 기반 대화 시스템에서 하나의 단순한 세부 목표를 가지는것 입니다.
+* 사용자는 여러 태스크의 조합을 통해 하나의 도메인 구축 가능합니다.
+* 태스크별로 엔티티와 인텐트를 가질 수 있습니다.
+
+### Task Graph
+* 도메인에서의 대화 흐름을 태스크들의 directed edge로 나타난 그래프
+* 태스크 이동 조건은 사용자 발화, 발화 이력, DB 값 등에 따라 결정됩니다.
+
+### Task 메인 화면
 
 * 좌측 상단의 task, entity, intent 버튼이 있으며 클릭시, 해당하는 정보로 이동 가능 합니다.
 * 우측 상단의 Domains 버튼 클릭시 기존 도메인 목록으로 이동합니다.
@@ -32,7 +44,17 @@
 * When the agent restarts, the agent says 에 필요한 정보를 입력 가능합니다.
 * The Agent gathers information from user by filling slots 에 필요한 정보를 입력 가능합니다.
 
-### 시나리오 > Entity
+
+
+## 시나리오 > Entity
+
+### Entity
+* 도메인에서 사용자-시스템 간 주고 받는 의미 개념 정의
+* ETRI 대화 시스템에서는 엔티티를 클래스와 슬롯의 계층적인 구조로 정의
+* Slot : 사용자와 시스템 간 대화를 진행하여 도메인에 주어진 목적을 해결하기 위해 공유해야 할 개념 정보 [ex)피자종류, 피자크기]
+* Class : Slot의 그룹
+
+### Entity 메인 화면
 
 * 상단의 검색창에 찾고자 하는 entity에 포함된 text를 입력하면 검색이 가능합니다.
 * 각 task 별로 하위 내용과 함께 목록에 나타납니다.
@@ -56,11 +78,15 @@
 
 ![image](https://user-images.githubusercontent.com/68629376/88264614-03c61600-cd07-11ea-9ec0-69488b91a671.png)
 
-### 시나리오 > Intent
+## 시나리오 > Intent
 
+* Intent : 사용자(나 시스템 발화)의 발화 의도 [ex)페퍼로니 피자 줘 : 인텐트=피자주문, 종류는 페퍼로니]
+* ETRI 대화 시스템에서는 이를 특정한 형태로 나타내고, DA(Dialog Act)라고 부릅니다.
+* 발화 의도 인식 결과에 따라 대화 시스템이 출력할 시스템 발화가 결정됩니다.
+
+## Intent 메인화면
 * 상단의 검색창에 찾고자 하는 intents에 포함된 text를 입력하면 검색이 가능합니다.
 * Intents 목록을 볼 수 있습니다.
 * 우측 상단의 Create Intent를 클릭하여 새로운 Intent를 생성 가능합니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88265874-32dd8700-cd09-11ea-9003-6cf0faddbc3f.png)
-
