@@ -8,7 +8,7 @@
 
 * 우측 상단 추가하기 버튼을 클릭한 후에 아래와 같은 창에서 대표단어와 동의단어를 설정하여 유의어를 처리합니다.
 
-![image](https://user-images.githubusercontent.com/68629376/88356840-28240000-cda4-11ea-87e9-1eabbc64d350.png)
+![image](https://user-images.githubusercontent.com/68629376/88361556-62959900-cdb4-11ea-9c21-a780084e1d73.png)
 
 # NLP 사전관리 > 사용자 사전
 
