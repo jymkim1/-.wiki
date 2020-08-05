@@ -1,6 +1,6 @@
 # 대화 모니터링 > 대화 이력 조회
 
-* 대화 이력을 조회 가능한 page입니다.
+* 대화 이력을 조회 가능한 페이지입니다.
 * 좌측 상단의 기간을 설정하여 조회 가능합니다.
 * 검색창에서는 Session id, Bot Name, User id, Domain, Count, Dialog Count, Unknown, Count를 설정하여 검색 가능 합니다.
 * 목록에서는 Session ID, 챗봇, 대화 시작일시, 대화 종료일시, 도메인 수, 대화 수, 미답변 수, 사용자 ID를 확인할 수 있습니다.
