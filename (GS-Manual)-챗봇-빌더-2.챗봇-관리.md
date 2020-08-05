@@ -1,9 +1,9 @@
 # 챗봇빌더 > 챗봇 관리
-챗봇빌더에서 사용할 수 있는 bot들을 개별적으로 관리(추가,제거,수정)합니다.
+챗봇빌더에서 사용할 수 있는 챗봇들을 개별적으로 관리(추가,제거,수정)합니다.
 
 ## 챗봇관리 메인 화면
-* 우측상단의 검색 기능으로 bot이름 검색이 가능합니다.
-* 샘플 챗봇 추가(Tutorial Bot)와 챗봇 추가 기능이 있습니다.
+* 우측상단의 검색 기능으로 챗봇의 이름 검색이 가능합니다.
+* 샘플 챗봇 추가와 챗봇 추가 기능이 있습니다.
 * 챗봇들이 목록에 아이콘과 함께 보이며 생성 날짜가 게시되어 있습니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88254249-aa062180-ccef-11ea-8375-ce0af9d17bcc.png)
@@ -20,7 +20,7 @@
 
 ![image](https://user-images.githubusercontent.com/68629376/88254743-1fbebd00-ccf1-11ea-8c4d-81012a91303c.png)
 
-* Tutorial Bot 혹은 Tutorial Bot2 중 하나를 선택한 후에 추가하기 버튼을 누르면 Created. 팝업이 나타납니다.
+* Tutorial Bot 혹은 Tutorial Bot2 중 하나를 선택한 후에 추가하기 버튼을 누르면 'Created' 팝업이 나타납니다.
 * 확인을 누르면 샘플 챗봇이 정상적으로 추가됩니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88254818-690f0c80-ccf1-11ea-9817-a11e71051107.png)
@@ -64,6 +64,7 @@
 
 ## 챗봇 추가 화면 (PREITF)
 
+* ITF : 의도 분류 (Intent Finder)
 * PREITF 패턴 매칭시 BQA를 SKIP하고 ITF로 진입합니다.
 * preitf_id, itf_order, pattern, Action으로 구분되어 있습니다.
 * 우측 상단 ADD PATTERN을 통해 신규 등록이 가능합니다.
@@ -81,7 +82,7 @@
 
 * 도메인 생성버튼을 클릭하면 Q&A 관리 화면(List)으로 전환됩니다.
 * 질문/응답을 선택하여 그에 해당하는 list 검색가능합니다.
-* 검색후 나타나는 list에 대한 행의 개수를 설정할 수 있습니다.(5, 10, 15, 20, 30, 50, 100)
+* 검색후 나타나는 리스트에 대한 행의 개수를 설정할 수 있습니다.(5, 10, 15, 20, 30, 50, 100)
 
 ![image](https://user-images.githubusercontent.com/68629376/88256954-98c11300-ccf7-11ea-8a1a-0de9210898b0.png)
 
