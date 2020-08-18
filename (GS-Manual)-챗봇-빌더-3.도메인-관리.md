@@ -20,5 +20,6 @@
 ![image](https://user-images.githubusercontent.com/68629376/88259098-957c5600-ccfc-11ea-891d-54a803f8a2b1.png)
 
 * Q&A 도메인에서 도메인을 추가, 수정 (이름/설명), 제거 가능합니다.
+* 동일질문에 여러 응답을 추가 가능하며, 랜덤으로 output 됩니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88259320-fc9a0a80-ccfc-11ea-87dd-6770cbae4d7d.png)
