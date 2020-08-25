@@ -95,6 +95,11 @@
 
 * 우측상단의 추가하기 버튼으로 Q&A를 생성할 수 있습니다.
 * 추가하기에서 Domain name, Team code, 사번, Answer, Question 을 설정할 수 있습니다.
+* Answer 우측의 RC(Rich Content) 를 선택하면 Button, Image/URL, API, NONE을 선택할 수 있습니다.
+* Button : 사용자의 input에 맞는 버튼을 생성함으로서 답변할 수 있습니다.
+* Image/URL : 사용자의 input에 맞는 image나 링크(URL)을 생성함으로서 답변할 수 있습니다.
+* API : 사용자의 input에 맞는 API를 생성함으로서 답변할 수 있습니다.
+* NONE : Button, Image, URL, API 등을 사용하지 않습니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88257505-d3777b00-ccf8-11ea-8f8e-cb105cbd9cf5.png)
 
