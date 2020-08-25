@@ -103,7 +103,6 @@
 * Q&A Index 화면에서 인덱싱을 할 수 있습니다.
 * 전체 인덱싱 혹은 추가 인덱싱을 할 수 있습니다.
 * 인덱싱시에 DB에서 solr의 검색 엔진에 data를 보내어 추후 챗봇 ITF 관련 검색 엔진 기능을 향상 시킵니다.
-*
 * 인덱싱 내역에서 내역을 확인할 수 있습니다. (No, Total, Type, indexing_started_dtm, committed_dtm, taken_time, creator_id)
 
 ![image](https://user-images.githubusercontent.com/68629376/88259098-957c5600-ccfc-11ea-891d-54a803f8a2b1.png)
