@@ -29,7 +29,7 @@
 * 우측 상단의 챗봇 추가 버튼을 클릭합니다.
 * 아래와 같은 챗봇을 설정할 수 있는 창이 나타납니다.
 
-![image](https://user-images.githubusercontent.com/68629376/88254938-d58a0b80-ccf1-11ea-8160-10422b5d71d7.png)
+![image](https://user-images.githubusercontent.com/68629376/91276183-2216aa00-e7bc-11ea-9279-9ffd8b84f170.png)
 
 ## 챗봇 추가 화면 (기본정보)
 * 챗봇 이름을 설정할 수 있습니다.
@@ -85,7 +85,7 @@
 * 질문 추천 사용 유무를 ON/OFF 할 수 있습니다.
 * 질문 추천 사용시 형태소 매칭 오차 범위를 설정 가능하며, 재확인 메세지를 수정할 수 있습니다.
 
-![image](https://user-images.githubusercontent.com/68629376/88256724-f6a12b00-ccf6-11ea-9d3c-7a901cce94de.png)
+![image](https://user-images.githubusercontent.com/68629376/91276327-5722fc80-e7bc-11ea-84d5-5e3aaf4dd970.png)
 
 * 도메인 생성버튼을 클릭하면 Q&A 관리 화면(List)으로 전환됩니다.
 * 질문/응답을 선택하여 그에 해당하는 list 검색가능합니다.
