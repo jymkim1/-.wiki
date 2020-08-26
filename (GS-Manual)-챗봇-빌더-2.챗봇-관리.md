@@ -101,7 +101,7 @@
 * API : 사용자의 input에 맞는 API를 출력합니다.
 * NONE : Button, Image, URL, API 등을 사용하지 않습니다.
 
-![image](https://user-images.githubusercontent.com/68629376/91266960-45862880-e7ad-11ea-8c7a-5b0f50bdabb8.png)
+![image](https://user-images.githubusercontent.com/68629376/91267098-90a03b80-e7ad-11ea-9c78-7d659fcd9559.png)
 
 * 우측 상단에서 도메인 인덱스, 엑셀 업로드, 엑셀 다운로드, RICH CONTENT 엑셀 업로드가 가능합니다.
 
