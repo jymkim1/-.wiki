@@ -12,12 +12,12 @@
 * TPS 그래프의 세로축은 초당 트랜잭션 건수를 의미합니다.
 * 대화 처리 결과 그래프의 세로축은 대화 처리 결과의 건수를 의미합니다.
 
-![image](https://user-images.githubusercontent.com/68629376/88253902-6bbc3280-ccee-11ea-9717-3fe54b38fe55.png)
+![image](https://user-images.githubusercontent.com/68629376/91275757-8ab15700-e7bb-11ea-8e66-4841979f904d.png)
 
 ## 서비스 현황 조회 기능
 
-* 특정 챗봇의 특정 날짜의 시간별 통계를 조회할 수 있습니다.
-* 특정 챗봇의 일정 기간의 서비스 현황을 파악할 수 있습니다.
+* 일자 조회 : 특정 챗봇의 특정 날의 시간의 흐름에 따른 통계를 조회할 수 있습니다.
+* 구간 조회 : 특정 챗봇의 일정 기간의 서비스 현황을 파악할 수 있습니다.
 * 챗봇의 종류를 선택하여 특정 챗봇의 서비스 현황을 파악할 수 있습니다.
 
-![image](https://user-images.githubusercontent.com/68629376/88254098-0ae12a00-ccef-11ea-9598-ab8c3bb0a26d.png)
+![image](https://user-images.githubusercontent.com/68629376/91275842-a87ebc00-e7bb-11ea-8ff6-3dd3d5258ddd.png)
