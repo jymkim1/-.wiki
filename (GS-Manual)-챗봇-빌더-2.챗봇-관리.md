@@ -98,10 +98,10 @@
 * Answer 우측의 RC(Rich Content) 를 선택하면 Button, Image/URL, API, NONE을 선택할 수 있습니다.
 * Button : 사용자의 input에 맞는 버튼을 생성함으로서 답변할 수 있습니다.
 * Image/URL : 사용자의 input에 맞는 image나 링크(URL)을 생성함으로서 답변할 수 있습니다.
-* API : 사용자의 input에 맞는 API를 생성함으로서 답변할 수 있습니다.
+* API : 사용자의 input에 맞는 API를 출력합니다.
 * NONE : Button, Image, URL, API 등을 사용하지 않습니다.
 
-![image](https://user-images.githubusercontent.com/68629376/88257505-d3777b00-ccf8-11ea-8f8e-cb105cbd9cf5.png)
+![image](https://user-images.githubusercontent.com/68629376/91266960-45862880-e7ad-11ea-8c7a-5b0f50bdabb8.png)
 
 * 우측 상단에서 도메인 인덱스, 엑셀 업로드, 엑셀 다운로드, RICH CONTENT 엑셀 업로드가 가능합니다.
 
@@ -113,5 +113,6 @@
 ![image](https://user-images.githubusercontent.com/68629376/88259098-957c5600-ccfc-11ea-891d-54a803f8a2b1.png)
 
 * Q&A 도메인에서 도메인을 추가, 수정 (이름/설명), 제거 가능합니다.
+* 동일질문에 여러 응답을 추가 가능하며, 랜덤으로 output 됩니다.
 
 ![image](https://user-images.githubusercontent.com/68629376/88259320-fc9a0a80-ccfc-11ea-87dd-6770cbae4d7d.png)
